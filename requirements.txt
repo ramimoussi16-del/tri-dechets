@@ -1,5 +1,5 @@
 streamlit
-scikit-learn==1.6.2
+scikit-learn==VERSION_KAGGLE
 pandas
 numpy
 joblib
